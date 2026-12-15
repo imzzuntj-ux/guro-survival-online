@@ -1,0 +1,69 @@
+PASS sprint and stop
+PASS jump and landing
+PASS wall collision
+PASS vault
+PASS slide under roof
+PASS wall run
+PASS ledge climb
+PASS camera collision
+PASS v07 sprint target
+jump apex 1.837 airtime 0.608
+PASS v06 jump apex and airtime
+PASS v02 no upward ground snap
+PASS v02 ceiling and fall
+PASS v02 stepping off elevated edge
+PASS v02 map includes 25m+ structures
+PASS v02 airborne pose varies and blends
+PASS v03 preserves wall jump arc
+PASS actual skeleton has all driven joints
+PASS all procedural states yield unit quaternions and finite joints
+PASS rig motion is deterministic and no frame-accumulation drift
+PASS run and raised hands produce distinct model poses
+PASS v06 base run target
+PASS v05 seated slide has low head and both feet ahead close to floor
+PASS contact skin repair isolates hand from pants and leaves unrelated vertices intact
+PASS contact triangle cuts require actual large stretch
+PASS multi-pose contact diagnostic finds a welded edge even without opposing labels
+PASS city chunk is seed deterministic and spatially varied
+PASS streaming bounded in all directions and revisits exact same geometry
+PASS generated collision geometry stays within own chunk
+PASS street is connected through chunk seams and distant travel has no wall
+PASS city spawn is clear and actual building is solid
+PASS city access step vault lands on its solid top
+PASS starter landmark and badge are available with unique IDs
+rare landmarks per 3600 chunks 121
+PASS four rare archetypes generated at deterministic sparse positions
+PASS starter collectible pickup, removal and persisted revisit
+PASS landmark discovery and relic persist independently
+PASS combo accepts diverse tricks only, banks and saves after inactivity
+PASS all starter main path steps have valid rise and clear standing positions
+PASS real movement controller climbs starter first two steps via vault
+PASS main ascent is traversable for all four landmark archetypes with actual movement controller
+PASS hidden rooftop collectible has an open side and can be reached from upper deck
+PASS outdoor parks replace indoor arcade geometry
+PASS drift produces lateral lag and score
+PASS jet and glide physics and preserved base jump
+PASS automatic launch and removal of breakable blocks
+PASS OSM and COP30 map streaming, elevation, and source counts
+PASS real map starter vehicle and pad accessible; blocks absent
+PASS car collision pushes passive car and resolves penetration
+PASS real data boundary transitions to procedural city and revisits deterministically
+PASS atlas has georeferenced actual station and district labels
+PASS road mesh vertices and triangle centroids follow terrain plane
+PASS map parkour platforms and markers generated deterministically
+PASS keyframed prop interaction has distinct body and arm phases with finite rig transforms
+PASS v14 city densification and local height cap
+PASS v17 large deterministic zombie population and clear starter
+PASS v15 all optimized GLB assets valid and indexed
+PASS v15 new parkour and rooftop props have finite solid proxies
+PASS v15 river has geo-referenced surface meshes
+PASS v16 fit preserves native asset proportions
+PASS v16 stable vehicle asset by identity
+PASS v16 mission progression
+PASS v18 five contact penalties end run, cooldown prevents repeated frame penalties
+PASS v17 survival requires both elapsed time and movement
+PASS v17 height separation prevents contact penalty
+PASS v17 map building count exceeds 2400 and zombie render budget is bounded
+PASS v17 zombie pursuit moves in clear area without entering solid structures
+PASS v18 car and buggy shield but board does not
+PASS v18 fantasy pulse temporarily stuns and disables zombie without contact injury

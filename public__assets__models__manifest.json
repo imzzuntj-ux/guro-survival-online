@@ -1,0 +1,152 @@
+{
+  "BLD-001": {
+    "source": "b2e1bdb6-d0e1-4f22-b7ae-bb816572062d.glb",
+    "triangles": 10075,
+    "bytes": 981028,
+    "originalTriangles": 4808822
+  },
+  "BLD-002": {
+    "source": "f261ed76-28b6-4644-ad91-1bee69ff9cf6.glb",
+    "triangles": 7014,
+    "bytes": 749548,
+    "originalTriangles": 4988634
+  },
+  "BLD-003": {
+    "source": "46ec6363-a44f-457f-8db5-1e5957013e4c.glb",
+    "triangles": 6283,
+    "bytes": 720992,
+    "originalTriangles": 4917666
+  },
+  "BLD-004": {
+    "source": "c95c68f5-9205-433a-a6af-cae8d0dc29c3.glb",
+    "triangles": 9563,
+    "bytes": 977700,
+    "originalTriangles": 4964578
+  },
+  "BLD-005": {
+    "source": "569da1bf-fd8d-4f70-9373-cee77ec2b8c4.glb",
+    "triangles": 7354,
+    "bytes": 802584,
+    "originalTriangles": 4979028
+  },
+  "BLD-006": {
+    "source": "modern office building 3d model.glb",
+    "triangles": 4969,
+    "bytes": 631256,
+    "originalTriangles": 4986144
+  },
+  "BLD-007": {
+    "source": "industrial warehouse 3d model.glb",
+    "triangles": 3534,
+    "bytes": 477728,
+    "originalTriangles": 4878570
+  },
+  "BLD-012": {
+    "source": "modern house 3d model.glb",
+    "triangles": 10787,
+    "bytes": 1096700,
+    "originalTriangles": 4995054
+  },
+  "VEH-001": {
+    "source": "car.glb",
+    "triangles": 7383,
+    "bytes": 771124,
+    "originalTriangles": 4997076
+  },
+  "VEH-002": {
+    "source": "car2.glb",
+    "triangles": 7932,
+    "bytes": 822660,
+    "originalTriangles": 4968186
+  },
+  "VEH-003": {
+    "source": "car3.glb",
+    "triangles": 9666,
+    "bytes": 980840,
+    "originalTriangles": 4935452
+  },
+  "VEH-010": {
+    "source": "sci-fi hoverboard 3d model.glb",
+    "triangles": 3990,
+    "bytes": 467892,
+    "originalTriangles": 4998548
+  },
+  "PKR-001": {
+    "source": "industrial platform 3d model.glb",
+    "triangles": 24391,
+    "bytes": 2177424,
+    "originalTriangles": 4933508
+  },
+  "PKR-003": {
+    "source": "skywalk bridge 3d model.glb",
+    "triangles": 7296,
+    "bytes": 774716,
+    "originalTriangles": 4994602
+  },
+  "PKR-009": {
+    "source": "industrial loading ramp 3d model.glb",
+    "triangles": 6051,
+    "bytes": 667592,
+    "originalTriangles": 4952278
+  },
+  "PKR-011": {
+    "source": "industrial staircase 3d model.glb",
+    "triangles": 3180,
+    "bytes": 598204,
+    "originalTriangles": 4974050
+  },
+  "PKR-012": {
+    "source": "industrial platform 3d model (1).glb",
+    "triangles": 3441,
+    "bytes": 487860,
+    "originalTriangles": 4935594
+  },
+  "EQP-001": {
+    "source": "sci-fi jetpack 3d model.glb",
+    "triangles": 15592,
+    "bytes": 1463592,
+    "originalTriangles": 4998012
+  },
+  "EQP-002": {
+    "source": "mechanical wing jetpack 3d model.glb",
+    "triangles": 4453,
+    "bytes": 573148,
+    "originalTriangles": 4974120
+  },
+  "PRP-006": {
+    "source": "green tree 3d model.glb",
+    "triangles": 11646,
+    "bytes": 1308824,
+    "originalTriangles": 4926102
+  },
+  "PRP-008": {
+    "source": "air conditioning unit 3d model.glb",
+    "triangles": 8917,
+    "bytes": 983380,
+    "originalTriangles": 4953664
+  },
+  "PRP-009": {
+    "source": "blue water tank 3d model.glb",
+    "triangles": 5624,
+    "bytes": 676280,
+    "originalTriangles": 4993484
+  },
+  "COL-001": {
+    "source": "urban explorer badge 3d model.glb",
+    "triangles": 4434,
+    "bytes": 567072,
+    "originalTriangles": 4845242
+  },
+  "COL-002": {
+    "source": "skyline token 3d model.glb",
+    "triangles": 5623,
+    "bytes": 716572,
+    "originalTriangles": 4915372
+  },
+  "ZMB-001": {
+    "originalTriangles": 4658,
+    "triangles": 4658,
+    "bytes": 8742668,
+    "rigged": true
+  }
+}
